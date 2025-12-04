@@ -1,4 +1,8 @@
 import pandas as pd
-a=[1,7,3]
-s=pd.Series(a,index=['1.','2.','3.'])
+data={
+    "calories": [420,380,390],
+    "duration":[50,40,45]
+}
+s=pd.DataFrame(data,index=['day1','day2','day3'])
+print(s.loc['day1':'day2'])
 print(s)
